@@ -1,0 +1,12 @@
+version: 1
+rules:
+  - expected: Astro
+    patterns: [astro, ASTRO]
+  - expected: Go
+    patterns: [golang, Golang, GO]
+  - expected: Nitric
+    patterns: [nitric, NITRIC]
+  - expected: Infrastructure from Code
+    patterns: [IfC, IFC]
+  - expected: MacBook
+    patterns: [macbook, Macbook]
