@@ -1,3 +1,4 @@
+# テンプレートに以下のルールを入れておくと最初から校正ができる
 version: 1
 rules:
   - expected: Astro
